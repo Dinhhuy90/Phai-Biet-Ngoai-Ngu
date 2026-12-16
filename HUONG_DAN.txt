@@ -1,0 +1,1 @@
+Đưa toàn bộ file trong thư mục lên cùng một địa chỉ HTTPS (ví dụ Netlify Drop). Trên iPhone mở địa chỉ bằng Safari > Chia sẻ > Thêm vào màn hình chính. Khi nâng cấp, thay index.html và đổi CACHE trong sw.js, tải lại lên cùng địa chỉ. Không đổi địa chỉ để giữ dữ liệu. Dịch trực tuyến và một số giọng đọc cần mạng. Dữ liệu không đồng bộ giữa thiết bị.
